@@ -11,8 +11,8 @@
 ## Fakultet elektrotehnike i računarstva
 # Naziv projekta
 
-##### Tim: <TG02.4>
-##### HoodClassics
+##### Tim: <TG07.1>
+##### Ime tima
 
 ##### Nastavnik: Vlado Sruk
 
