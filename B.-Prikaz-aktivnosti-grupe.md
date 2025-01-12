@@ -137,9 +137,9 @@
 | Sekvencijski dijagrami | 4.11.2024. | D. Strmečki | Odrađeno |  
 | Priprema za prezentiranje napretka | 11.11.2024. | Cijeli tim | Odrađeno |  
 | Izrada početne stranice | 1.11.2024. | Frontend podtim | Odrađeno |  
-| Spajanje s bazom podataka | 20.11.2024. | H. Radoš | U tijeku |  
-| Implementacija interaktivne karte s pinovima | 12.1.2025. | Backend podtim | U tijeku |  
-| Dizajn i razvoj registracije korisnika | 12.1.2025. | Backend podtim | U tijeku |  
+| Spajanje s bazom podataka | 20.11.2024. | H. Radoš | Odrađeno |  
+| Implementacija interaktivne karte s pinovima | 12.1.2025. | Backend podtim | Odrađeno  |  
+| Dizajn i razvoj registracije korisnika | 12.1.2025. | Backend podtim | Odrađeno  |  
 | Kreiranje sustava za objave i tagove | 12.1.2025. | Backend podtim | U tijeku |  
 | Moderatorski sustav | 13.1.2025. | Backend podtim | U tijeku |  
 | Testiranje alfa verzije aplikacije | 12.1.2025. | Cijeli tim | Planirano |  
