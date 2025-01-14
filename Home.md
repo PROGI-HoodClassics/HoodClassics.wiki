@@ -21,8 +21,8 @@
 Aplikaciji HoodClassics trenutno se može pristupiti preko web preglednika.
 
 ### Izvorni kod aplikacije
-Kod aplikacije nalazi se na GitHubu projekta i podijeljen je na backend i frontend dijelove aplikacije. Kod backend razvoja nalazi se u grani backend na poveznici [https://github.com/PROGI-HoodClassics/HoodClassics/tree/backend], a kod za frontend dio aplikacije na grani frontend na poveznici [https://github.com/PROGI-HoodClassics/HoodClassics/tree/frontend].
+Kod aplikacije nalazi se na GitHubu projekta i podijeljen je na backend i frontend dijelove aplikacije. Kod backend razvoja nalazi se u grani backend na poveznici <https://github.com/PROGI-HoodClassics/HoodClassics/tree/backend>, a kod za frontend dio aplikacije na grani frontend na poveznici <https://github.com/PROGI-HoodClassics/HoodClassics/tree/frontend>.
 
 
 ### Poveznica za GitHub projekta: 
-[https://github.com/PROGI-HoodClassics/HoodClassics]
+<https://github.com/PROGI-HoodClassics/HoodClassics>
