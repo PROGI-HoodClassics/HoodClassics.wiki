@@ -11,3 +11,5 @@ books/SE
 8. React documentation, https://react.dev/,
 9. Spring Security documentation, https://docs.spring.io/spring-security/site/docs/current/api/index.html,
 10. Spring documentation, https://docs.spring.io/spring-framework/reference/index.html
+11. Tripadvisor, https://www.tripadvisor.com/
+12. Google maps, https://www.google.com/maps
