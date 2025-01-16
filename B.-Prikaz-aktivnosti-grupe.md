@@ -115,6 +115,11 @@
 * *Prisustvovali:* H. Radoš, I. Bevanda, D. Ćubelić, J. Borić, M. Piskač, D. Strmečki  
 * *Teme sastanka:*  
   * Konzultacije s profesorom o demonstraciji alfa verzije aplikacije  
+
+**17. sastanak**  
+* *Datum:* 7. siječnja 2025.
+* *Prisustvovali:* H. Radoš, I. Bevanda, D. Ćubelić, J. Borić, M. Piskač, D. Strmečki  
+* *Teme sastanka:*  
   * Komentari na sigurnosne aspekte:  
     - Uvođenje dodatnih sigurnosnih mjera u autentifikaciju korisnika  
   * Ubrzavanje razvoja backend dijela  
@@ -122,6 +127,30 @@
     - Zoom mape  
     - Dodavanje lajkova i potencijalno rangiranje objava
 
+**18. sastanak**  
+* *Datum:* 12. siječnja 2025.
+* *Prisustvovali:* H. Radoš, I. Bevanda, D. Ćubelić, J. Borić, M. Piskač, D. Strmečki  
+* *Teme sastanka:*  
+  * popravljanje funkcionalnosti aplikacije (rađenje objava od strane korisnika)  
+  * frontendov dio aplikacije vezan uz izradu objava
+
+**19. sastanak**  
+* *Datum:* 13. siječnja 2025.
+* *Prisustvovali:* H. Radoš, I. Bevanda, D. Ćubelić, J. Borić, M. Piskač, D. Strmečki  
+* *Teme sastanka:*  
+  * Konzultacije s profesorom o demonstraciji alfa verzije aplikacije  
+  * Komentari na: 
+        - limit za tekst u objavi
+        - log out
+        - pin kojim se korisnik kređe po mapi potencijalno staviti da je prikayan druge boje
+        - korištenje Seleniuma za testiranje aplikacije
+
+**20. sastanak**  
+* *Datum:* 15. siječnja 2025.
+* *Prisustvovali:* H. Radoš, I. Bevanda, D. Ćubelić, J. Borić, M. Piskač, D. Strmečki  
+* *Teme sastanka:*  
+  * podijela zadataka za ostatak obaveza koje se trebaju dovršiti do kraja tjedna  
+  * komentiranje korištenih tehnologija za dokumentiranje na wikiju
 
 # **Plan rada**
 
