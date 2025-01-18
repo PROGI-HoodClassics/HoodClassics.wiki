@@ -15,7 +15,7 @@
 |2. |popravljanje funkcionalnih zahtjeva |  H. Radoš| 16.1.2025.|
 |3. |opis obrazaca uporabe |  H. Radoš| 16.1.2025.|
 | | |  D. Strmečki| 16.1.2025.|
-|2. | dodavanje aktora koji nedostaju| 17.1.2025.
+|2. | dodavanje aktora koji nedostaju|D. Strmečki| 17.1.2025.|
 |3. |popravljanje opisa obrazaca uporabe |  D. Strmečki| 17.1.2025.|
 | | |  D. Strmečki| 14.1.2025.|
 | | |  D. Strmečki| 14.1.2025.|
