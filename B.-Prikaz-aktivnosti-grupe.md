@@ -152,6 +152,13 @@
   * podijela zadataka za ostatak obaveza koje se trebaju dovršiti do kraja tjedna  
   * komentiranje korištenih tehnologija za dokumentiranje na wikiju
 
+**21. sastanak**  
+* *Datum:* 19. siječnja 2025.
+* *Prisustvovali:* H. Radoš, I. Bevanda, D. Ćubelić, J. Borić, M. Piskač, D. Strmečki  
+* *Teme sastanka:*  
+  * uljepšavanje koda  
+  * točnost novih dijagrama 
+
 # **Plan rada**
 
 | **Zadatak** | **Rok** | **Zaduženi** | **Status** |  
