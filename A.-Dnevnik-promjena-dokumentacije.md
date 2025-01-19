@@ -19,7 +19,7 @@
 |2.3| dodavanje funkcionalnih zahtjeva koji nedostaju|  D. Strmečki| 16.1.2025.|
 |2.4|popravljanje funkcionalnih zahtjeva |  H. Radoš| 16.1.2025.|
 |3.3|opis obrazaca uporabe |  H. Radoš| 16.1.2025.|
-|B.1|dodani održani sastanci | D. Strmečki| 16.1.2025.|
+|B.3|dodani održani sastanci | D. Strmečki| 16.1.2025.|
 |4.2|ažuriranje arhitekture i dizajna sustava |  D. Strmečki| 16.1.2025.|
 |4.3|ažuriranje arhitekture i dizajna sustava | H. Radoš| 16.1.2025.|
 |2.5| dodavanje aktora koji nedostaju |D. Strmečki| 17.1.2025.|
