@@ -20,8 +20,8 @@
 | | |  D. Strmečki| 14.1.2025.|
 | | |  D. Strmečki| 14.1.2025.|
 | | |  D. Strmečki| 14.1.2025.|
-|0. |popravljeni sekvencimjski dijagrami |  D. Strmečki| 18.1.2025.|
-
+|0. |popravljeni sekvencijski dijagrami |  D. Strmečki| 18.1.2025.|
+|3. |popravljen opis sekvencijskih dijagrama |  D. Strmečki| 19.1.2025.|
 
 
 
