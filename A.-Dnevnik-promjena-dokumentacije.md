@@ -39,7 +39,9 @@
 |8.1|dodane upute za puštanje u pogon | H. Radoš| 19.1.2025.|  
 |1.3|popravci|D. Strmečki|24.1.2025.|
 |4.7|dodavanje opisa er dijagrama i relacijske sheme|D. Strmečki|24.1.2025.|
+|4.8|dodavanje dijagrama stanja|D. Strmečki|24.1.2025.|
 |6.1|dokumentiranje ispitivanja u Postman-u|I. Bevanda|24.1.2025.|
+|6.2|dokumentiranje ispitivanja u Selenium-u|D. Strmečki|24.1.2025.|
 |9.1|dodavnaje zaključka|D. Strmečki|24.1.2025.|
 
 
