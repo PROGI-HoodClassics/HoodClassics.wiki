@@ -38,6 +38,9 @@
 |7.2|dodavanje korištenih tehnologija |  D. Strmečki| 19.1.2025.|
 |8.1|dodane upute za puštanje u pogon | H. Radoš| 19.1.2025.|  
 |1.3|popravci|D. Strmečki|24.1.2025.|
+|4.7|dodavanje opisa er dijagrama i relacijske sheme|D. Strmečki|24.1.2025.|
+|6.1|dokumentiranje ispitivanja u Postman-u|I. Bevanda|24.1.2025.|
+|9.1|dodavnaje zaključka|D. Strmečki|24.1.2025.|
 
 
 
