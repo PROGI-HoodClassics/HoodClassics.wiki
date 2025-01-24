@@ -41,6 +41,6 @@
 
 
 
-> **Napomena**: Naš je tim mijenjao git prilikom izrade projekta, te je Dnevnik promjena dokumentacije trenutno sastavljen na način da uključuje samo revizije novog. 
+> **Napomena**: Naš je tim mijenjao git prilikom izrade projekta, te je Dnevnik promjena dokumentacije trenutno sastavljen na način da uključuje revizije sa oba. 
 > Također, promjene u Dnevniku promjena dokumentacije nisu refletkirane u tablici.
 
