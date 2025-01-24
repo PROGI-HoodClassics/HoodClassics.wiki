@@ -206,26 +206,26 @@ Tablica aktivnosti prikazuje koliko je svaki član tima pridonio kojoj aktivnost
 | Upravljanje projektom | 0 | 0 | 0 | 0 | 20 | 0 |  
 | Opis projektnog zadatka | 2 | 2 | 2 | 2 | 2 | 2  |  
 | Funkcionalni zahtjevi | 1 | 1 | 0 | 1 | 1 | 3 |  
-| Dijagram obrazaca | 0 | 0 | 0 | 0 | 4 | 4|  
+| Dijagram obrazaca | 0 | 0 | 0 | 0 | 4 | 4 |  
 | Sekvencijski dijagrami | 0 | 0 | 0 | 0 | 0 | 4 |  
 | Opis ostalih zahtjeva | 0 | 0 | 0 | 0 | 0 | 3 |  
 | Opis projekta | 0 | 0 | 0 | 0 | 0 | 4 |
-| Arhitektura i dizajn sustava| 11 | 0 | 0 | 0 | 0 | 0 |  
-| Baza podataka | 4 | 0 | 0 | 0 | 3 | 0 |  
+| Arhitektura i dizajn sustava| 11 | 0 | 5 | 0 | 0 | 0 |  
+| Baza podataka | 4 | 0 | 2 | 0 | 3 | 0 |  
 | opis baze podataka | 0 | 0 | 0 | 0 | 0 | 2 |  
-| Dijagram razreda | 0 | 0 | 1 | 0 | 0 | 0 |  
+| Dijagram razreda | 0 | 0 | 3 | 0 | 0 | 0 |  
 | Dijagram stanja | 0 | 0 | 0 | 0 | 1 | 1 |  
 | Dijagram aktivnosti | 0 | 0 | 0 | 0 | 1 | 1 |  
 | Dijagram komponenti | 0 | 0 | 0 | 0 | 1 | 1 |  
-| Korištene tehnologije i alati | 10 | 0 | 7 | 0 | 0 | 2 |  
-| Ispitivanje programskog rješenja | 8 | 2 | 0 | 2 | 15 | 0 |  
+| Korištene tehnologije i alati | 10 | 0 | 20 | 0 | 0 | 2 |  
+| Ispitivanje programskog rješenja | 8 | 2 | 0 | 10 | 15 | 0 |  
 | Dijagram razmještaja | 0 | 0 | 0 | 0 | 1 | 1 |  
 | Upute za puštanje u pogon | 1 | 0 | 0 | 0 | 2 | 0 |  
 | Dnevnik sastajanja | 0 | 0 | 0 | 0 | 0 | 4 |  
 | Zaključak i budući rad | 0 | 0 | 0 | 0 | 0 | 2 |  
 | Popis literature | 1 | 0 | 0 | 0 | 0 | 1 |  
-| izrada aplikacije | 10 | 60 | 0 | 25 | 10 | 0 |  
-| izrada baze podataka | 8 | 0 | 0 | 0 | 0 | 0 |  
+| izrada aplikacije | 10 | 60 | 25 | 25 | 10 | 0 |  
+| izrada baze podataka | 8 | 0 | 2 | 0 | 0 | 0 |  
 | spajanje s bazom podataka | 2 | 0 | 2 | 0 | 3 | 0 |  
 | dokumentiranje plana projekta i uključenosti | 0 | 0 | 0 | 0 | 0 | 3 |
 | dokumentacija specifikacije obrazaca uporabe | 0 | 0 | 0 | 0 | 0 | 4 |
