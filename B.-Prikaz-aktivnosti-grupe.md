@@ -214,7 +214,7 @@ Tablica aktivnosti prikazuje koliko je svaki član tima pridonio kojoj aktivnost
 | Baza podataka | 0 | 0 | 0 | 0 | 3 | 0 |  
 | opis baze podataka | 0 | 0 | 0 | 0 | 0 | 2 |  
 | Dijagram razreda | 0 | 0 | 1 | 0 | 0 | 0 |  
-| Dijagram stanja | 0 | 0 | 0 | 0 | 1 | 0 |  
+| Dijagram stanja | 0 | 0 | 0 | 0 | 1 | 1 |  
 | Dijagram aktivnosti | 0 | 0 | 0 | 0 | 1 | 1 |  
 | Dijagram komponenti | 0 | 0 | 0 | 0 | 1 | 1 |  
 | Korištene tehnologije i alati | 7 | 0 | 7 | 0 | 0 | 2 |  
