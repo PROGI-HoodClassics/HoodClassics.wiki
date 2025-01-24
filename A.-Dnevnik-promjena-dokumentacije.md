@@ -37,6 +37,7 @@
 |4.6|popravak dijagrama stanja i aktivnosti | H. Radoš| 19.1.2025.|
 |7.2|dodavanje korištenih tehnologija |  D. Strmečki| 19.1.2025.|
 |8.1|dodane upute za puštanje u pogon | H. Radoš| 19.1.2025.|  
+|1.3|popravci|D. Strmečki|24.1.2025.|
 
 
 
