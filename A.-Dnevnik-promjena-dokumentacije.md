@@ -42,6 +42,7 @@
 |4.8|dodavanje dijagrama stanja|D. Strmečki|24.1.2025.|
 |6.1|dokumentiranje ispitivanja u Postman-u|I. Bevanda|24.1.2025.|
 |6.2|dokumentiranje ispitivanja u Selenium-u|D. Strmečki|24.1.2025.|
+|6.3|dodavanje alata za komunikaciju u dokumentaciju|D. Strmečki|24.1.2025.|
 |9.1|dodavnaje zaključka|D. Strmečki|24.1.2025.|
 
 
