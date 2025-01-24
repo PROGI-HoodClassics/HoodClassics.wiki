@@ -182,14 +182,14 @@
 | Spajanje s bazom podataka | 20.11.2024. | H. Radoš | Odrađeno |  
 | Implementacija interaktivne karte s pinovima | 12.1.2025. | Backend podtim | Odrađeno  |  
 | Dizajn i razvoj registracije korisnika | 12.1.2025. | Backend podtim | Odrađeno  |  
-| Kreiranje sustava za objave i tagove | 12.1.2025. | Backend podtim | U tijeku |  
-| Moderatorski sustav | 13.1.2025. | Backend podtim | U tijeku |  
-| Testiranje alfa verzije aplikacije | 12.1.2025. | Cijeli tim | Planirano |  
-| Implementacija osnovnih funkcionalnosti alfa verzije (registracija, prikaz karte, objave) | 13.1.2025. | Cijeli tim | Planirano |  
-| Implementacija sustava za pretragu objava po tagovima | 16.1.2025. | Backend podtim | Planirano |  
-| Implementacija dodatnih funkcionalnosti (zoom, lajkanje, prijave) | 18.1.2025. | Backend i frontend podtimovi | Planirano |  
-| Testiranje finalne verzije aplikacije | 13.1.2025. | Cijeli tim | Planirano |  
-| Provjera finalne verzije projekta | 18.1.2025. | Cijeli tim | Planirano |  
+| Kreiranje sustava za objave i tagove | 12.1.2025. | Backend podtim | Odrađeno  |  
+| Moderatorski sustav | 13.1.2025. | Backend podtim | Odrađeno |  
+| Testiranje alfa verzije aplikacije | 12.1.2025. | Cijeli tim | Odrađeno |  
+| Implementacija osnovnih funkcionalnosti alfa verzije (registracija, prikaz karte, objave) | 13.1.2025. | Cijeli tim | Odrađeno |  
+| Implementacija sustava za pretragu objava po tagovima | 16.1.2025. | Backend podtim | Odrađeno |  
+| Implementacija dodatnih funkcionalnosti (zoom, lajkanje, prijave) | 18.1.2025. | Backend i frontend podtimovi | Odrađeno |  
+| Testiranje finalne verzije aplikacije | 13.1.2025. | Cijeli tim | Odrađeno |  
+| Provjera finalne verzije projekta | 18.1.2025. | Cijeli tim | Odrađeno |  
 
 ### **Napomena:**
 - **Cijeli tim**: H. Radoš, I. Bevanda, D. Ćubelić, J. Borić, M. Piskač, D. Strmečki  
