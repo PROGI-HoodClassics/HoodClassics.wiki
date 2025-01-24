@@ -210,7 +210,7 @@ Tablica aktivnosti prikazuje koliko je svaki član tima pridonio kojoj aktivnost
 | Sekvencijski dijagrami | 0 | 0 | 0 | 0 | 0 | 4 |  
 | Opis ostalih zahtjeva | 0 | 0 | 0 | 0 | 0 | 3 |  
 | Opis projekta | 0 | 0 | 0 | 0 | 0 | 4 |
-| Arhitektura i dizajn sustava| 11 | 0 | 5 | 0 | 0 | 0 |  
+| Arhitektura i dizajn sustava| 11 | 0 | 5 | 0 | 2 | 0 |  
 | Baza podataka | 4 | 0 | 2 | 0 | 3 | 0 |  
 | opis baze podataka | 0 | 0 | 0 | 0 | 0 | 2 |  
 | Dijagram razreda | 0 | 0 | 3 | 0 | 0 | 0 |  
