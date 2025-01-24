@@ -218,17 +218,17 @@ Tablica aktivnosti prikazuje koliko je svaki član tima pridonio kojoj aktivnost
 | Dijagram aktivnosti | 0 | 0 | 0 | 0 | 1 | 0 |  
 | Dijagram komponenti | 0 | 0 | 0 | 0 | 1 | 0 |  
 | Korištene tehnologije i alati | 7 | 0 | 7 | 0 | 0 | 0 |  
-| Ispitivanje programskog rješenja | 2 | 0 | 0 | 0 | 15 | 0 |  
+| Ispitivanje programskog rješenja | 2 | 0 | 0 | 2 | 15 | 0 |  
 | Dijagram razmještaja | 0 | 0 | 0 | 0 | 1 | 0 |  
 | Upute za puštanje u pogon | 1 | 0 | 0 | 0 | 2 | 0 |  
 | Dnevnik sastajanja | 0 | 0 | 0 | 0 | 0 | 2 |  
 | Zaključak i budući rad | 0 | 0 | 0 | 0 | 0 | 0 |  
 | Popis literature | 1 | 0 | 0 | 0 | 0 | 0 |  
-| izrada aplikacije | 10 | 10 | 0 | 10 | 10 | 0 |  
+| izrada aplikacije | 10 | 10 | 0 | 25 | 10 | 0 |  
 | izrada početne stranice | 0 | 4 | 0 | 3 | 0 | 0 |  
 | izrada login i register stranice | 0 | 2 | 0 | 3 | 1 | 0 |
-| izrada komponenti za frontend | 0 | 2 | 0 | 2 | 1 | 0 |
-| implementacija dizajna | 0 | 2 | 0 | 2 | 0 | 0 |
+| izrada komponenti za frontend | 0 | 2 | 0 | 5 | 1 | 0 |
+| implementacija dizajna | 0 | 2 | 0 | 15 | 0 | 0 |
 | izrada baze podataka | 0 | 0 | 0 | 0 | 0 | 0 |  
 | spajanje s bazom podataka | 2 | 0 | 2 | 0 | 3 | 0 |  
 | dokumentiranje plana projekta i uključenosti | 0 | 0 | 0 | 0 | 0 | 2 |
