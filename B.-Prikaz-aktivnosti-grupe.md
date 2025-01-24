@@ -159,6 +159,15 @@
   * uljepšavanje koda  
   * točnost novih dijagrama 
 
+
+**22. sastanak**  
+* *Datum:* 24. siječnja 2025.
+* *Prisustvovali:* H. Radoš, I. Bevanda, D. Ćubelić, J. Borić, M. Piskač, D. Strmečki  
+* *Teme sastanka:*  
+  * popravak deploymenta
+  * dogovori oko testiranja
+  * dogovori oko dokumentacije 
+
 # **Plan rada**
 
 | **Zadatak** | **Rok** | **Zaduženi** | **Status** |  
