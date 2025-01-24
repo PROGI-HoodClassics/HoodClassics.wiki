@@ -1,8 +1,14 @@
 *tablica A.01: Dnevnik promjena dokumentacije*
 | Rev. | Opis promjene/dodatka | Autori  | Datum      |
 | ---- |:--------------------- |:------- |:---------- |
-|0.1| napravljen predložak  |D. Strmečki| 30.10.2024 |
+|0.|inicijalni home page|M. Piskač|28.10.2024.|
+|0.1| napravljen predložak  |D. Strmečki| 4.11.2024 |
+|0.|nova verzija dokumentacije za projekt|D. Strmečki|11.11.2024.|
+|2.|dodatne revizije prve verzije dokumentacije za projekt|D. Strmečki|11.11.2024.|
 |0.2| preseljen wiki sa starog gita |D. Strmečki         | 15.11.2024.|
+|1.|opis projektnog zadatka|D.Strmečki|15.11.2024.|
+|2.|funkcionalni i nefunkcionalni zahtjevi|D.Strmečki|15.11.2024.|
+|4.|dodane slike za opis projkta|D. Strmečki|15.11.2024.|
 |2.1|   ažurirani prioriteti funkcionalnih zahtjeva  |  D. Strmečki       | 10.1.2025.|  
 |B.1|dodani održani sastanci | D. Strmečki| 10.1.2025.|
 |B.2|ažuriran plan rada | D. Strmečki| 10.1.2025.|
