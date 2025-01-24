@@ -205,25 +205,25 @@ Tablica aktivnosti prikazuje koliko je svaki član tima pridonio kojoj aktivnost
 | -------- | ------- | ------- | ------- | ------- | ------- | ------- |
 | Upravljanje projektom | 0 | 0 | 0 | 0 | 20 | 0 |  
 | Opis projektnog zadatka | 2 | 2 | 2 | 2 | 2 | 2  |  
-| Funkcionalni zahtjevi | 1 | 1 | 0 | 1 | 1 | 1 |  
-| Opis pojedinih obrazaca | 0 | 0 | 0 | 0 | 0 | 0 |  
-| Dijagram obrazaca | 0 | 0 | 0 | 0 | 4 | 0 |  
-| Sekvencijski dijagrami | 0 | 0 | 0 | 0 | 0 | 2 |  
-| Opis ostalih zahtjeva | 0 | 0 | 0 | 0 | 0 | 2 |  
+| Funkcionalni zahtjevi | 1 | 1 | 0 | 1 | 1 | 3 |  
+| Dijagram obrazaca | 0 | 0 | 0 | 0 | 4 | 4|  
+| Sekvencijski dijagrami | 0 | 0 | 0 | 0 | 0 | 4 |  
+| Opis ostalih zahtjeva | 0 | 0 | 0 | 0 | 0 | 3 |  
 | Opis projekta | 0 | 0 | 0 | 0 | 0 | 4 |
 | Arhitektura i dizajn sustava| 4 | 0 | 0 | 0 | 0 | 0 |  
 | Baza podataka | 0 | 0 | 0 | 0 | 3 | 0 |  
+| opis baze podataka | 0 | 0 | 0 | 0 | 0 | 2 |  
 | Dijagram razreda | 0 | 0 | 1 | 0 | 0 | 0 |  
 | Dijagram stanja | 0 | 0 | 0 | 0 | 1 | 0 |  
-| Dijagram aktivnosti | 0 | 0 | 0 | 0 | 1 | 0 |  
-| Dijagram komponenti | 0 | 0 | 0 | 0 | 1 | 0 |  
-| Korištene tehnologije i alati | 7 | 0 | 7 | 0 | 0 | 0 |  
+| Dijagram aktivnosti | 0 | 0 | 0 | 0 | 1 | 1 |  
+| Dijagram komponenti | 0 | 0 | 0 | 0 | 1 | 1 |  
+| Korištene tehnologije i alati | 7 | 0 | 7 | 0 | 0 | 2 |  
 | Ispitivanje programskog rješenja | 2 | 0 | 0 | 2 | 15 | 0 |  
-| Dijagram razmještaja | 0 | 0 | 0 | 0 | 1 | 0 |  
+| Dijagram razmještaja | 0 | 0 | 0 | 0 | 1 | 1 |  
 | Upute za puštanje u pogon | 1 | 0 | 0 | 0 | 2 | 0 |  
-| Dnevnik sastajanja | 0 | 0 | 0 | 0 | 0 | 2 |  
-| Zaključak i budući rad | 0 | 0 | 0 | 0 | 0 | 0 |  
-| Popis literature | 1 | 0 | 0 | 0 | 0 | 0 |  
+| Dnevnik sastajanja | 0 | 0 | 0 | 0 | 0 | 4 |  
+| Zaključak i budući rad | 0 | 0 | 0 | 0 | 0 | 2 |  
+| Popis literature | 1 | 0 | 0 | 0 | 0 | 1 |  
 | izrada aplikacije | 10 | 10 | 0 | 25 | 10 | 0 |  
 | izrada početne stranice | 0 | 4 | 0 | 3 | 0 | 0 |  
 | izrada login i register stranice | 0 | 2 | 0 | 3 | 1 | 0 |
@@ -231,4 +231,5 @@ Tablica aktivnosti prikazuje koliko je svaki član tima pridonio kojoj aktivnost
 | implementacija dizajna | 0 | 2 | 0 | 15 | 0 | 0 |
 | izrada baze podataka | 0 | 0 | 0 | 0 | 0 | 0 |  
 | spajanje s bazom podataka | 2 | 0 | 2 | 0 | 3 | 0 |  
-| dokumentiranje plana projekta i uključenosti | 0 | 0 | 0 | 0 | 0 | 2 |
+| dokumentiranje plana projekta i uključenosti | 0 | 0 | 0 | 0 | 0 | 3 |
+| dokumentacija specifikacije obrazaca uporabe | 0 | 0 | 0 | 0 | 0 | 4 |
